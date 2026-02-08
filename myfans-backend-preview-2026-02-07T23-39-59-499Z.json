@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "exportedAt": "2026-02-07T23:39:59.498Z",
+    "version": "1.0",
+    "exportMode": "backend-only",
+    "totalRecords": 36,
+    "stats": {
+      "analyticsCollected": 0,
+      "byCategory": {
+        "content": 12,
+        "profile": 23,
+        "subscribers": 1
+      },
+      "lastActivity": "2026-02-07T23:38:55.465Z",
+      "postsViewed": 1,
+      "startedAt": "2026-02-07T23:39:56.905Z",
+      "totalIntercepted": 36
+    }
+  },
+  "parsedData": {
+    "posts": [
+      {
+        "authorId": 518071040,
+        "mediaCount": 3,
+        "mediaTypes": [
+          "photo",
+          "photo",
+          "photo"
+        ],
+        "platform": "onlyfans",
+        "postId": "2093673648",
+        "price": 0,
+        "text": "<p>Back! I’m gonna be posting every other day on here!! Hit me up for customs!!</p>",
+        "type": "post_detail",
+        "viewedAt": "2026-02-07T23:37:42.359Z"
+      }
+    ],
+    "analytics": []
+  }
+}

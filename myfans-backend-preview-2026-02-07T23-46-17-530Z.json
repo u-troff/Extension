@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "exportedAt": "2026-02-07T23:46:17.530Z",
+    "version": "1.0",
+    "exportMode": "backend-only",
+    "totalRecords": 21,
+    "stats": {
+      "totalIntercepted": 21,
+      "byCategory": {
+        "content": 10,
+        "profile": 10,
+        "subscribers": 1
+      },
+      "postsViewed": 0,
+      "analyticsCollected": 0,
+      "lastActivity": "2026-02-07T23:46:08.685Z",
+      "startedAt": "2026-02-07T23:43:56.172Z"
+    }
+  },
+  "parsedData": {
+    "posts": [],
+    "analytics": []
+  }
+}
